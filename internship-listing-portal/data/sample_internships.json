@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Web Development Intern",
+    "company": "BrightApps Technologies",
+    "location": "Chennai",
+    "domain": "Web Development",
+    "duration": "3 months",
+    "stipend": "Rs. 10,000 per month",
+    "work_mode": "Hybrid"
+  },
+  {
+    "title": "Python Developer Intern",
+    "company": "CodeCraft Labs",
+    "location": "Hyderabad",
+    "domain": "Software Development",
+    "duration": "2 months",
+    "stipend": "Rs. 8,000 per month",
+    "work_mode": "Remote"
+  }
+]

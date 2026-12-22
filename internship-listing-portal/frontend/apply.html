@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Apply for internship</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="topbar"><a class="brand" href="/">Intern<span>Connect</span></a><nav><a href="/">All internships</a></nav></header>
+<main class="form-wrap"><a href="/" class="back">← Back to internships</a><div class="form-card"><p class="eyebrow">APPLICATION FORM</p><h1>Apply for this internship</h1><p id="roleName" class="muted"></p>
+<form id="applicationForm">
+<label>Full name *<input id="name" required maxlength="100" placeholder="Enter your full name"></label>
+<label>Email address *<input id="email" type="email" required placeholder="name@example.com"></label>
+<label>Phone number *<input id="phone" type="tel" required placeholder="10 digit phone number"></label>
+<label>Resume filename (optional)<input id="resume" placeholder="Example: my_resume.pdf"><small>Demo version: enter a filename only. PDF/DOCX upload can be added as an extension.</small></label>
+<label>Cover note *<textarea id="cover" rows="5" required placeholder="Briefly tell us why you are interested."></textarea></label>
+<button class="primary" id="submitBtn" type="submit">Submit application</button><p id="formMessage" role="status"></p>
+</form></div></main><footer>InternConnect · Internship Listing Portal · Student project</footer><script src="apply.js"></script></body></html>
